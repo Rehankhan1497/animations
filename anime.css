@@ -1,0 +1,112 @@
+*{
+		margin:0;
+		padding:0;
+		
+}
+.cir{
+		height:980px;
+		width:100%;
+		background-color:red;
+		display:flex;
+		place-content:center;
+		place-items:center;
+		animation-delay:1s;
+		/* animation:grow 1s infinite alternate; */
+}
+
+.cir1{
+		height:700px;
+		width:700px;
+		display:inline-block;
+		background-color:#FAFAFA;
+		border-radius:1000px;
+		/* transition-duration: 1s; */
+		/* transition-property:height; */
+		display:flex;
+		place-content:center;
+		place-items:center;
+		animation-delay:6;
+		 animation:grow 1s infinite alternate;
+}
+@keyframes grow {
+  to { scale: 0.5; }
+}
+.cir11{
+		height:600px;
+		width:600px;
+		display:inline-block;
+		background-color:#E0E0E0;
+		border-radius:1000px;
+		/* transition-duration: 1s; */
+		/* transition-property:height; */
+		display:flex;
+		place-content:center;
+		place-items:center;
+		 /* background: blue; */
+		animation:grow 1s infinite alternate;
+		animation-delay:5;
+		/* animation-composition: accumulate; */
+		animation-duration:1s;
+}
+@keyframes grow {
+  to { scale: 1.4; }
+}
+.cir2{
+		height:400px;
+		width:400px;
+		display:inline-block;
+		background-color:#BDBDBD;
+		border-radius:1000px;
+		/* transition-duration: 2s; */
+		/* transition-property:height; */
+		display:flex;
+		place-content:center;
+		place-items:center;
+		animation-delay:2s;
+  animation:grow 1s infinite alternate;
+  
+}
+@keyframes grow {
+  to { scale: 1.3; }
+}
+
+.cir22{
+		height:230px;
+		width:230px;
+		display:inline-block;
+		background-color:#757575;
+		border-radius:1000px;
+		/* transition-duration: 1s; */
+		/* transition-property:height; */
+		display:flex;
+		place-content:center;
+		place-items:center;
+		 /* background: blue; */
+  animation:grow 2s infinite alternate;
+  /* animation-composition: accumulate; */
+  animation-delay:1s;
+  
+}
+@keyframes grow {
+  to { scale: 1.2; }
+}
+.cir212{
+		height:100px;
+		width:100px;
+		display:inline-block;
+		background-color:#424242;
+		border-radius:1000px;
+		/* transition-duration: 1s; */
+		/* transition-property:height; */
+		display:flex;
+		place-content:center;
+		place-items:center;
+		 /* background: blue; */
+  animation:grow 2s infinite alternate;
+  /* animation-delay:2s; */
+  /* animation-composition: accumulate; */
+  animation-delay:1s;
+}
+@keyframes grow {
+  to { scale: 1.1; }
+}
